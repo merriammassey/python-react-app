@@ -37,7 +37,7 @@ def get_projects():
 
 @app.post("/projects", response_model=Project)
 def add_project(project: Project):
-    memory_db["projects"].append(project)
+    memory_db["projects"].append(projects)
     return project
 
 
